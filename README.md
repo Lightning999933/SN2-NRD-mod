@@ -12,3 +12,11 @@ denoising lumen reflections alone i measured about 2ms at native 1080p, denoisin
 #### its advantage is higher quality denoising
 ## known issues:
 i havent yet figured out how to tune NRD properly, this means theres a lot of smearing and ghosting on plane surfaces..
+
+# how to install:
+extract the zip in the releases into the games main directory, and launch with the launch-NRD(/HWRT) cmd
+
+### when using this with the HWRT restoration mod:
+https://github.com/Lightning999933/Subnautica2-real-HWRT-restoration-mod - use the launch-HWRT.cmd, as that will launch the game with both HWRT and NRD enabled
+
+#### confession: this mods code was created with the use of OpenAI's Codex, tuning, testing is done by hand, without its assistance
